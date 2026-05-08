@@ -1,0 +1,359 @@
+/* css/about.css - CSS khusus untuk halaman Tentang Kami */
+
+/* Hero About */
+.hero-about {
+    background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+    padding: 120px 20px 80px;
+    text-align: center;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-about::before {
+    content: '';
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    top: -200px;
+    right: -100px;
+    animation: float 6s ease-in-out infinite;
+}
+
+.hero-about::after {
+    content: '';
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    bottom: -100px;
+    left: -100px;
+    animation: float 8s ease-in-out infinite reverse;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-30px); }
+}
+
+.hero-about-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-about h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.hero-about p {
+    font-size: 1.4rem;
+    opacity: 0.95;
+}
+
+/* About Section */
+.about-section {
+    padding: 80px 20px;
+}
+
+/* Content Cards */
+.content-card {
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    margin-bottom: 40px;
+    animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.content-card h2 {
+    color: #1a365d;
+    margin-bottom: 25px;
+    font-size: 2.3rem;
+    font-weight: 700;
+}
+
+.content-card p {
+    line-height: 1.9;
+    color: #555;
+    font-size: 1.15rem;
+    margin-bottom: 20px;
+}
+
+/* Visi Misi Grid */
+.visi-misi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.visi-misi-card {
+    background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+    padding: 40px;
+    border-radius: 20px;
+    color: white;
+    box-shadow: 0 10px 30px rgba(26, 54, 93, 0.3);
+    transition: all 0.3s ease;
+}
+
+.visi-misi-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(26, 54, 93, 0.4);
+}
+
+.visi-misi-card h3 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.visi-misi-card p,
+.visi-misi-card ul {
+    line-height: 2;
+    font-size: 1.1rem;
+}
+
+.visi-misi-card ul {
+    padding-left: 25px;
+}
+
+.visi-misi-card li {
+    margin-bottom: 10px;
+}
+
+/* Nilai-nilai Grid */
+.nilai-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 35px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.nilai-item {
+    padding: 30px 20px;
+    background: #f8f9fa;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.nilai-item:hover {
+    background: white;
+    box-shadow: 0 8px 25px rgba(26, 54, 93, 0.1);
+    transform: translateY(-5px);
+}
+
+.nilai-icon {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+
+.nilai-item h4 {
+    color: #1a365d;
+    margin-bottom: 12px;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.nilai-item p {
+    color: #7f8c8d;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Pencapaian Section */
+.pencapaian-section {
+    background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+    padding: 70px 30px;
+    border-radius: 20px;
+    color: white;
+    text-align: center;
+    margin-bottom: 40px;
+    box-shadow: 0 10px 30px rgba(26, 54, 93, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.pencapaian-section::before {
+    content: '';
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    top: -150px;
+    right: -100px;
+}
+
+.pencapaian-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    font-weight: 700;
+    position: relative;
+    z-index: 1;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 40px;
+    position: relative;
+    z-index: 1;
+}
+
+.stat-item {
+    padding: 20px;
+}
+
+.stat-number {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.stat-label {
+    font-size: 1.2rem;
+    opacity: 0.95;
+}
+
+/* CTA Section (shared dengan landing) */
+.cta-section {
+    background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+    padding: 80px 20px;
+    color: white;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.cta-section::before {
+    content: '';
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    top: -150px;
+    left: -100px;
+}
+
+.cta-content {
+    position: relative;
+    z-index: 1;
+}
+
+.cta-content h2 {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.cta-content p {
+    font-size: 1.3rem;
+    margin-bottom: 40px;
+    opacity: 0.95;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn-cta {
+    padding: 14px 40px;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn-cta-primary {
+    background: white;
+    color: #1a365d;
+}
+
+.btn-cta-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.btn-cta-secondary {
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    border: 2px solid white;
+}
+
+.btn-cta-secondary:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: translateY(-3px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-about h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-about p {
+        font-size: 1.1rem;
+    }
+
+    .content-card {
+        padding: 30px 25px;
+    }
+
+    .content-card h2 {
+        font-size: 1.8rem;
+    }
+
+    .visi-misi-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nilai-grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 20px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .cta-content h2 {
+        font-size: 2rem;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+    }
+
+    .btn-cta {
+        width: 100%;
+        max-width: 300px;
+    }
+}

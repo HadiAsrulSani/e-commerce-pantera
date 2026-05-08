@@ -1,0 +1,557 @@
+/* css/auth.css - CSS khusus untuk halaman login dan register */
+
+/* Auth Container Modern */
+.auth-container-modern {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Animated background circles */
+.auth-container-modern::before {
+    content: '';
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    top: -200px;
+    right: -200px;
+    animation: float 6s ease-in-out infinite;
+}
+
+.auth-container-modern::after {
+    content: '';
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    bottom: -100px;
+    left: -100px;
+    animation: float 8s ease-in-out infinite reverse;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-30px); }
+}
+
+/* Login Wrapper */
+.modern-login-wrapper {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    max-width: 950px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    position: relative;
+    z-index: 1;
+    animation: slideUp 0.6s ease-out;
+}
+
+/* Register Wrapper */
+.modern-register-wrapper {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    max-width: 1100px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 380px 1fr;
+    position: relative;
+    z-index: 1;
+    animation: slideUp 0.6s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Left Panel - Visual (Login & Register) */
+.login-visual-panel,
+.register-visual-panel {
+    background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+    padding: 60px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.register-visual-panel {
+    padding: 50px 35px;
+}
+
+.login-visual-panel::before,
+.register-visual-panel::before {
+    content: '';
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    top: -100px;
+    right: -100px;
+}
+
+.login-visual-panel::after,
+.register-visual-panel::after {
+    content: '';
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    bottom: -50px;
+    left: -50px;
+}
+
+.brand-logo {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 20px;
+    z-index: 1;
+    animation: bounce 2s ease-in-out infinite;
+}
+
+.brand-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.brand-name {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    z-index: 1;
+}
+
+.brand-tagline {
+    text-align: center;
+    z-index: 1;
+    opacity: 0.95;
+    line-height: 1.6;
+}
+
+.brand-tagline h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+.register-visual-panel .brand-tagline h3 {
+    font-size: 1.3rem;
+}
+
+.brand-tagline p {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+.register-visual-panel .brand-tagline p {
+    font-size: 0.95rem;
+}
+
+.features-list {
+    margin-top: 30px;
+    z-index: 1;
+    width: 100%;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+}
+
+.feature-icon {
+    font-size: 24px;
+}
+
+/* Right Panel - Form (Login & Register) */
+.login-form-panel,
+.register-form-panel {
+    padding: 60px 50px;
+    background: white;
+}
+
+.register-form-panel {
+    padding: 50px 45px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+/* Custom scrollbar untuk register */
+.register-form-panel::-webkit-scrollbar {
+    width: 8px;
+}
+
+.register-form-panel::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.register-form-panel::-webkit-scrollbar-thumb {
+    background: var(--primary-color);
+    border-radius: 10px;
+}
+
+.form-header-modern {
+    margin-bottom: 35px;
+}
+
+.register-form-panel .form-header-modern {
+    margin-bottom: 30px;
+}
+
+.form-header-modern h2 {
+    color: var(--dark-color);
+    font-size: 2rem;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.form-header-modern p {
+    color: #7f8c8d;
+    font-size: 0.95rem;
+}
+
+/* Enhanced Form Groups */
+.form-group-modern {
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.register-form-panel .form-group-modern {
+    margin-bottom: 22px;
+}
+
+.form-group-modern label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--dark-color);
+    font-size: 0.95rem;
+}
+
+.register-form-panel .form-group-modern label {
+    font-size: 0.9rem;
+}
+
+.input-wrapper-modern {
+    position: relative;
+}
+
+.form-group-modern input,
+.form-group-modern textarea,
+.form-group-modern select {
+    width: 100%;
+    padding: 14px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: #f8f9fa;
+}
+
+.register-form-panel .form-group-modern input,
+.register-form-panel .form-group-modern textarea,
+.register-form-panel .form-group-modern select {
+    padding: 13px 16px;
+    font-size: 0.95rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.form-group-modern textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.form-group-modern input:focus,
+.form-group-modern textarea:focus,
+.form-group-modern select:focus {
+    outline: none;
+    border-color: #2c5282;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(44, 82, 130, 0.15);
+}
+
+.toggle-password-icon {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #7f8c8d;
+    font-size: 20px;
+    user-select: none;
+    transition: color 0.3s;
+}
+
+.toggle-password-icon:hover {
+    color: #2c5282;
+}
+
+/* Form Row untuk 2 kolom */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Login & Register Button Enhanced */
+.btn-login-modern,
+.btn-register-modern {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(44, 82, 130, 0.4);
+    margin-top: 10px;
+}
+
+.btn-register-modern {
+    margin-top: 15px;
+}
+
+.btn-login-modern:hover,
+.btn-register-modern:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(44, 82, 130, 0.5);
+}
+
+.btn-login-modern:active,
+.btn-register-modern:active {
+    transform: translateY(0);
+}
+
+/* Alert Modern */
+.alert-modern {
+    padding: 14px 18px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.alert-modern.alert-danger {
+    background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+    color: #721c24;
+    border-left: 4px solid #dc3545;
+}
+
+.alert-modern.alert-danger::before {
+    content: '⚠️';
+    font-size: 1.2rem;
+}
+
+.alert-modern.alert-success {
+    background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+    color: #155724;
+    border-left: 4px solid #28a745;
+}
+
+.alert-modern.alert-success::before {
+    content: '✅';
+    font-size: 1.2rem;
+}
+
+/* Password Strength Indicator */
+.password-strength {
+    margin-top: 8px;
+    height: 4px;
+    background: #e0e0e0;
+    border-radius: 2px;
+    overflow: hidden;
+    display: none;
+}
+
+.password-strength.active {
+    display: block;
+}
+
+.password-strength-bar {
+    height: 100%;
+    transition: all 0.3s ease;
+    border-radius: 2px;
+}
+
+.strength-weak { 
+    width: 33%; 
+    background: #e74c3c; 
+}
+
+.strength-medium { 
+    width: 66%; 
+    background: #f39c12; 
+}
+
+.strength-strong { 
+    width: 100%; 
+    background: #27ae60; 
+}
+
+.password-hint {
+    font-size: 0.8rem;
+    color: #7f8c8d;
+    margin-top: 5px;
+}
+
+/* Links Modern */
+.auth-links-modern {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.auth-links-modern p {
+    color: #7f8c8d;
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+}
+
+.auth-links-modern a {
+    color: #1a365d;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s;
+    display: inline-block;
+}
+
+.auth-links-modern a:hover {
+    color: #2c5282;
+    transform: translateX(3px);
+}
+
+.back-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .modern-register-wrapper {
+        grid-template-columns: 1fr;
+        max-width: 600px;
+    }
+
+    .register-visual-panel {
+        padding: 40px 30px;
+    }
+
+    .features-list {
+        display: none;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .modern-login-wrapper {
+        grid-template-columns: 1fr;
+        max-width: 450px;
+    }
+
+    .login-visual-panel,
+    .register-visual-panel {
+        padding: 40px 30px;
+    }
+
+    .login-form-panel,
+    .register-form-panel {
+        padding: 40px 30px;
+    }
+
+    .brand-logo {
+        font-size: 42px;
+    }
+
+    .brand-name {
+        font-size: 2rem;
+    }
+
+    .brand-tagline h3 {
+        font-size: 1.2rem;
+    }
+
+    .form-header-modern h2 {
+        font-size: 1.6rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .auth-container-modern {
+        padding: 10px;
+    }
+
+    .login-form-panel {
+        padding: 30px 20px;
+    }
+
+    .register-form-panel {
+        padding: 30px 20px;
+    }
+
+    .brand-logo {
+        font-size: 36px;
+    }
+
+    .form-group-modern input,
+    .form-group-modern textarea,
+    .form-group-modern select {
+        padding: 12px 14px;
+        font-size: 0.9rem;
+    }
+}
